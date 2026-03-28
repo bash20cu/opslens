@@ -46,7 +46,7 @@ export function ChartsPanel({
 }: ChartsPanelProps) {
   return (
     <section className="grid gap-6 lg:grid-cols-2">
-      <article className="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
+      <article className="rounded-[2rem] border border-white/70 bg-white/95 p-7 shadow-[0_18px_70px_rgba(15,23,42,0.08)] backdrop-blur">
         <h2 className="text-lg font-semibold text-slate-900">{barChartHeading}</h2>
         <p className="mt-1 text-sm text-slate-600">{barChartDescription}</p>
 
@@ -68,7 +68,7 @@ export function ChartsPanel({
         </div>
       </article>
 
-      <article className="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
+      <article className="rounded-[2rem] border border-white/70 bg-white/95 p-7 shadow-[0_18px_70px_rgba(15,23,42,0.08)] backdrop-blur">
         <h2 className="text-lg font-semibold text-slate-900">{pieChartHeading}</h2>
         <p className="mt-1 text-sm text-slate-600">{pieChartDescription}</p>
 

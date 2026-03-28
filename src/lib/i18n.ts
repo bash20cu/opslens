@@ -8,8 +8,17 @@ export interface UiCopy {
   brandTag: string;
   heroTitle: string;
   heroDescription: string;
+  heroEyebrow: string;
+  heroSecondaryText: string;
   uploadButton: string;
+  demoButton: string;
   processingButton: string;
+  dropzoneTitle: string;
+  dropzoneDescription: string;
+  dropzoneHint: string;
+  dropzoneActive: string;
+  successTitle: string;
+  successDescription: string;
   languageLabel: string;
   uploadedFileLabel: string;
   clientSideBadge: string;
@@ -72,11 +81,21 @@ export const translations: Record<Locale, UiCopy> = {
     pageDescription:
       'Upload a CSV or Excel file and explore a preview table, KPIs, charts, and a simple column summary in the browser.',
     brandTag: 'OpsLens',
-    heroTitle: 'Explore your data without a backend',
+    heroEyebrow: 'Lightweight analytics, instant feedback',
+    heroTitle: 'Turn raw spreadsheets into a clean operational dashboard',
     heroDescription:
-      'Upload a CSV or Excel file and instantly get a preview table, KPI cards, basic charts, and a simple summary for each column.',
+      'Upload a CSV or Excel file and instantly transform it into KPI cards, charts, and a clear data preview that feels like a real product.',
+    heroSecondaryText:
+      'Built for quick analysis in the browser with no backend, no database, and no setup friction.',
     uploadButton: 'Upload file',
+    demoButton: 'Try demo dataset',
     processingButton: 'Processing file...',
+    dropzoneTitle: 'Drop your file here',
+    dropzoneDescription: 'Drag and drop a CSV or Excel file, or click to browse from your computer.',
+    dropzoneHint: 'Supports .csv, .xlsx, and .xls',
+    dropzoneActive: 'Release to upload your file',
+    successTitle: 'File ready',
+    successDescription: 'Your dataset was processed successfully and the dashboard is now available below.',
     languageLabel: 'Language',
     uploadedFileLabel: 'Uploaded file',
     clientSideBadge: 'Client-side',
@@ -135,11 +154,21 @@ export const translations: Record<Locale, UiCopy> = {
     pageDescription:
       'Carga un archivo CSV o Excel y explora una vista previa, KPIs, gráficas y un resumen simple de columnas desde el navegador.',
     brandTag: 'OpsLens',
-    heroTitle: 'Explora tus datos sin backend',
+    heroEyebrow: 'Analítica ligera, feedback inmediato',
+    heroTitle: 'Convierte hojas crudas en un dashboard operativo claro',
     heroDescription:
-      'Sube un archivo CSV o Excel y obtén al instante vista previa, KPIs, gráficas básicas y un resumen simple por columna.',
+      'Sube un archivo CSV o Excel y transfórmalo al instante en KPIs, gráficas y una vista previa clara con sensación de producto real.',
+    heroSecondaryText:
+      'Pensado para análisis rápidos en el navegador, sin backend, sin base de datos y sin fricción de configuración.',
     uploadButton: 'Subir archivo',
+    demoButton: 'Probar dataset demo',
     processingButton: 'Procesando archivo...',
+    dropzoneTitle: 'Suelta tu archivo aquí',
+    dropzoneDescription: 'Arrastra un archivo CSV o Excel, o haz clic para buscarlo en tu computadora.',
+    dropzoneHint: 'Soporta .csv, .xlsx y .xls',
+    dropzoneActive: 'Suelta para cargar tu archivo',
+    successTitle: 'Archivo listo',
+    successDescription: 'Tu dataset se procesó correctamente y el dashboard ya está disponible más abajo.',
     languageLabel: 'Idioma',
     uploadedFileLabel: 'Archivo cargado',
     clientSideBadge: 'Cliente-side',
@@ -198,11 +227,21 @@ export const translations: Record<Locale, UiCopy> = {
     pageDescription:
       'Envie um arquivo CSV ou Excel e explore uma prévia, KPIs, gráficos e um resumo simples das colunas no navegador.',
     brandTag: 'OpsLens',
-    heroTitle: 'Explore seus dados sem backend',
+    heroEyebrow: 'Analytics leve, feedback imediato',
+    heroTitle: 'Transforme planilhas brutas em um dashboard operacional claro',
     heroDescription:
-      'Envie um arquivo CSV ou Excel e veja instantaneamente uma prévia, cartões de KPI, gráficos básicos e um resumo simples por coluna.',
+      'Envie um arquivo CSV ou Excel e transforme-o instantaneamente em KPIs, gráficos e uma prévia clara com cara de produto de verdade.',
+    heroSecondaryText:
+      'Feito para análises rápidas no navegador, sem backend, sem banco de dados e sem atrito de configuração.',
     uploadButton: 'Enviar arquivo',
+    demoButton: 'Testar dataset demo',
     processingButton: 'Processando arquivo...',
+    dropzoneTitle: 'Solte seu arquivo aqui',
+    dropzoneDescription: 'Arraste um arquivo CSV ou Excel, ou clique para procurá-lo no seu computador.',
+    dropzoneHint: 'Suporta .csv, .xlsx e .xls',
+    dropzoneActive: 'Solte para enviar seu arquivo',
+    successTitle: 'Arquivo pronto',
+    successDescription: 'Seu dataset foi processado com sucesso e o dashboard já está disponível abaixo.',
     languageLabel: 'Idioma',
     uploadedFileLabel: 'Arquivo enviado',
     clientSideBadge: 'Client-side',
