@@ -1,0 +1,13 @@
+---
+import { OpsLensDashboard } from '../components/OpsLensDashboard';
+import AppLayout from '../layouts/AppLayout.astro';
+import { translations } from '../lib/i18n';
+---
+
+<AppLayout
+  lang="en"
+  title={translations.en.pageTitle}
+  description={translations.en.pageDescription}
+>
+  <OpsLensDashboard client:load />
+</AppLayout>
